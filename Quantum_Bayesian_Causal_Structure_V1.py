@@ -53,9 +53,9 @@ np.random.seed(39)
 
 
 FILES = (
-    Path("/Users/4c/Desktop/GHQ/data/loto7_4736_k99.csv"),
-    Path("/Users/4c/Desktop/GHQ/data/loto7_4736_k99_loto_2990.csv"),
-    Path("/Users/4c/Desktop/GHQ/data/loto7_4736_k99_loto_plus_1746.csv"),
+    Path("/data/loto7_4736_k99.csv"),
+    Path("/data/loto7_4736_k99_loto_2990.csv"),
+    Path("/data/loto7_4736_k99_loto_plus_1746.csv"),
 )
 
 
@@ -3302,17 +3302,17 @@ Qiskit Controlled Rotations | Exact Factorized MAP
 loto7_4736_k99.csv
 VALIDACIJA | NLL 16.585210 | Pogodaka 1.3521
 TEST       | NLL 16.625392 | Pogodaka 1.2785
-NEXT       | 02 08 18 23 24 32 33
+NEXT       | 02 x 18 y 24 z 33
 
 loto7_4736_k99_loto_2990.csv
 VALIDACIJA | NLL 16.620326 | Pogodaka 1.2835
 TEST       | NLL 16.616430 | Pogodaka 1.2383
-NEXT       | 07 08 09 24 25 26 34
+NEXT       | 07 x 09 y 25 z 34
 
 loto7_4736_k99_loto_plus_1746.csv
 VALIDACIJA | NLL 16.663861 | Pogodaka 1.2977
 TEST       | NLL 16.672374 | Pogodaka 1.3397
-NEXT       | 02 11 18 23 27 29 32
+NEXT       | 02 x 18 y 27 z 32
 
 ==================================================================
 """
